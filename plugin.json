@@ -1,7 +1,8 @@
 {
 	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
-	"name": "oliver.session-titles",
+	"name": "tekumara.session-titles",
 	"version": "0.1.0",
 	"title": "Session titles",
-	"description": "Regenerate a Pi Roam session title using a personal title-model choice and curated conversation context."
+	"description": "Regenerate a Pi Roam session title using installation-wide model settings and curated conversation context.",
+	"requires": ["pi.coding"]
 }

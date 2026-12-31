@@ -1,7 +1,7 @@
 {
-	"name": "oliver-session-titles",
+	"name": "tekumara-session-titles",
 	"version": "0.1.0",
-	"description": "Regenerate a Pi Roam session title using a personal title-model choice and curated conversation context.",
+	"description": "Regenerate a Pi Roam session title using installation-wide model settings and curated conversation context.",
 	"keywords": [
 		"pi-roam-plugin"
 	],

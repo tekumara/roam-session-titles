@@ -64,12 +64,12 @@ export default defineFacet((host) => {
 			return {
 				regenerate: async ({ conversation, model, instructions }, ctx) => {
 					const known = settings.value;
-					if (known === undefined || known === null || known.known !== true || known.main !== conversation) {
-						return { title: "" };
-					}
+					if (known === undefined || known === null || known.known !== true) return { title: "" };
+					const targetConversation = conversation ?? known.main;
+					if (targetConversation === null || known.main !== targetConversation) return { title: "" };
 					const opened = await until(harnesses, (open) => open !== undefined && !open.closing, ctx);
 					if (opened === undefined) return { title: "" };
-					const target = await opened.durable.conversation(conversationId(conversation), ctx);
+					const target = await opened.durable.conversation(conversationId(targetConversation), ctx);
 					if (target === undefined) return { title: "" };
 					const task = shared.task;
 					if (task === undefined) throw new Error("Title generation is not ready.");

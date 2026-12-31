@@ -4,4 +4,4 @@
 import { plugin } from "@earendil-works/pi-roam/v1";
 
 // The maker of the plugin's names.
-export const sessionTitlesPlugin = plugin("oliver.session-titles");
+export const sessionTitlesPlugin = plugin("tekumara.session-titles");
