@@ -2,6 +2,14 @@
 
 Regenerate a session's title from its main conversation with a title model chosen separately from the session's active model.
 
+## Install
+
+Install from the public GitHub repository into a running Pi Roam instance:
+
+```sh
+pi-roam plugin install https://github.com/tekumara/roam-session-titles.git
+```
+
 ## Use
 
 Choose the title model and reasoning level in **Your settings → Your preferences → Session titles**. These settings, including optional title instructions, apply to everyone using this Pi and stay separate from the model answering in the transcript. Right-click a session in the Coding rail and choose **Regenerate title**, or run it from Cmd+K while its conversation is open. The plugin makes a one-off model request and renames the session.
